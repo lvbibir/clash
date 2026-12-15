@@ -16,6 +16,5 @@ DOMAIN-SUFFIX,icoe.pp.ua
 DOMAIN-SUFFIX,huijiwiki.com
 DOMAIN-SUFFIX,wiki.gg
 
-PROCESS-NAME,SlayTheSpire2.exe
 IP-CIDR,12.12.12.0/24
 
